@@ -1,11 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>DevTasks - Tarefas</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <div class="cabecalho">
+        <h1>Tarefas</h1>
+        <p>Gerencie aqui suas tarefas</p>
+    </div>
+
+    <div class="conteudo">
+        <div class="tarefas">
+            <h2>Tarefas</h2>
+
+            <label for="novaTarefa">Nova Tarefa:</label>
+            <input type="text" id="novaTarefa" placeholder="Adicione aqui sua tarefa">
+            
+            <button>Adicionar</button>
+        </div>
+
+        
+        <div class="suasTarefas">
+            <h2>Suas Tarefas</h2>
+
+            <div class="tarefa">
+                <input type="checkbox" id="tarefa-1">
+                <label for="tarefa-1">Estudar git</label>
+            </div>
+
+            <div class="tarefa">
+                <input type="checkbox" id="tarefa-2">
+                <label for="tarefa-2">Fazer Exercício</label>
+            </div>
+
+            <div class="tarefa">
+                <input type="checkbox" id="tarefa-3">
+                <label for="tarefa-3">Revisar Pull Request</label>
+            </div>
+
+         
+
+            
+        </div>
+    </div>
 </body>
 </html>

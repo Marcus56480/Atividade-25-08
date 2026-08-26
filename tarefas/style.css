@@ -1,4 +1,42 @@
 * 
 {
+    padding: 0px;
+    margin: 0px;
+}
+body
+{
+    background-color: rgb(235, 231, 231);
+}
+
+h2
+{
+    color: rgb(0, 0, 226);
+}
+.cabecalho
+{
+    text-align: center;
+    background-color: rgb(243, 243, 243);
+    color: rgb(0, 0, 226);
+    margin: 20px;
+}
+
+.tarefas
+{
     background-color: white;
+    margin: 20px;
+}
+
+button
+{
+    background-color: blue;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    color: white;
+}
+
+.suasTarefas
+{
+    background-color: white;
+    margin: 20px;
 }
