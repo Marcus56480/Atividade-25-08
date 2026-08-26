@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Página */
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+    padding: 40px;
+}
+
+/* Container principal */
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/*titulo*/
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+.usuarios
+{ 
+background-color: white;
+align-items: flex-start    ;   
+display: flex;
+flex-direction: column;
+padding: 20px;
+
+}
+button
+{
+background-color: blue;
+border: none;
+border-radius: 5px;
+color: white;
+padding: 5px;
+margin: 10px 0px;
+}
+.cadastro
+{
+ color: #2c3e50;
+ margin-bottom: 30px;
+}
+h2
+{
+    color: aqua;
+}
+
